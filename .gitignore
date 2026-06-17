@@ -96,3 +96,5 @@ AuthKey_*.p8
 
 *.log
 *.bak
+
+styleguide
